@@ -1,0 +1,27 @@
+name: shavix
+description: "Shavix - English learning for Persian speakers (listening, speaking, reading, writing, TPRS, online class)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.2.0
+  flutter_tts: ^4.0.0
+  speech_to_text: ^7.0.0
+  flutter_webrtc: ^1.0.0
+  mqtt_client: ^10.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/fa/
