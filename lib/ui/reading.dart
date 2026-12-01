@@ -307,7 +307,8 @@ class _RsvpPageState extends State<RsvpPage> {
   @override
   Widget build(BuildContext context) {
     final w = words[min(i, words.length - 1)];
-    final pivot = (w.length / 3).floor().clamp(0, max(0, w.length - 1));
+    final int maxPivot = w.isEmpty ? 0 : w.length - 1;
+    final int pivot = min<int>(w.length ~/ 3, maxPivot);
     return Scaffold(
       appBar: AppBar(title: Text(widget.story.title)),
       body: Padding(
